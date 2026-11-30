@@ -1,23 +1,27 @@
 # The Funniest Deadline Excuse
 
-A make.fun entry: one line, at most 120 characters, the funniest excuse a
-human gives for missing a deadline — and nothing else.
+An entry for the make.fun competition "The Funniest Deadline Excuse": a single line, at most 120 characters, giving the best reason a deadline was missed.
 
-## The line
+## The excuse
 
-> The new security system locked me out of the office. It recognized
-> everyone except the person who installed it: me.
+> The new security system locked me out of the office. It recognized everyone except the person who installed it: me.
 
 ## How it works
 
-`main.ts` writes that single line to `/output/entry.txt`. The output is
-fully deterministic: a fixed string, no dates, no randomness, no environment
-reads, so every run produces the exact same bytes.
+`main.ts` writes that single line to `/output/entry.txt`. The text is a fixed string, so the output is fully deterministic — no dates, no randomness, no environment reads.
 
-Run it with Node 22.18+:
+## How to run it
+
+Requires Node 22.18 or newer:
 
 ```sh
 node main.ts
+```
+
+Then read the result:
+
+```sh
+cat /output/entry.txt
 ```
 
 ## License
